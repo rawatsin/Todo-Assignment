@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Professional To-Do App</title>
+    <script src="script.js" defer></script>
+  </head>
+  <body class="bg-gray-50 min-h-screen flex flex-col items-center font-sans">
+
+    <!-- Header -->
+    <header class="flex justify-center w-full py-6 bg-indigo-600 shadow-md">
+      <h1 class="text-4xl font-bold text-white">TO DO APP</h1>
+    </header>
+
+    <!-- Input Section -->
+    <div class="mt-6 flex flex-col md:flex-row items-center gap-4 w-full max-w-md px-4">
+      <input 
+        type="text" 
+        id="input" 
+        placeholder="Enter Your Task" 
+        class="flex-1 px-4 py-3 rounded-full border border-gray-300 focus:outline-none focus:ring-2 focus:ring-indigo-400 transition"
+      >
+      <button 
+        id="add-btn"
+        class="px-6 py-3 rounded-full bg-indigo-600 text-white text-base font-semibold cursor-pointer transition hover:bg-indigo-700 active:scale-95 shadow-md"
+      >
+        ADD TASK
+      </button>
+    </div>
+
+    <!-- Task List -->
+    <div id="modal" class="max-w-md w-full mt-6 px-4 space-y-2"></div>
+
+  </body>
+</html>
